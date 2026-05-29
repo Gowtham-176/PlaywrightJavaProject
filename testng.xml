@@ -1,0 +1,8 @@
+<suite name="Playwright">
+	<test name="BasicTest">
+		<classes>
+			<class name="test.FirstTest.Java"/>
+			<class name="test.loginTest.java"/>
+		</classes>
+	</test>
+</suite>
